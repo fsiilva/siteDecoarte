@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ateliê Decor — Decoração & Interiores</title>
+    <meta
+      name="description"
+      content="Decoramos eventos e ambientes residenciais/comerciais com muito estilo. Portfólio, serviços e contato."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <div class="logo">
+            <img src="imagens/LogoDecoArte.png" alt="" />
+          </div>
+          <span>DecoArte</span>
+        </div>
+        <button class="hamb" aria-label="Abrir menu" onclick="toggleMenu()">
+          ☰
+        </button>
+        <div class="menu" id="menu">
+          <a href="#home">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato" class="cta">Fale Conosco</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="kicker">Decoração • Interiores • Eventos</span>
+          <h1>Transformamos espaços em experiências memoráveis.</h1>
+          <p>
+            Projetos autorais para residências, comércios e eventos. Curadoria
+            de peças, iluminação e paletas. Atendimento em todo o Brasil.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+            <a class="btn btn-ghost" href="#portfolio">Ver portfólio</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <figure class="hero-card">
+            <img
+              src="imagens/casamento.jpg"
+              alt="Sala de estar decorada com sofisticação"
+            />
+            <figcaption class="hero-badge">Casamentos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sobre nós</span>
+            <h2>Design que une estética, conforto e propósito</h2>
+          </div>
+          <p class="lead">
+            Mais de 8 anos criando composições exclusivas para pessoas e marcas
+            que valorizam detalhes.
+          </p>
+        </div>
+        <div class="about">
+          <div class="img-wrap reveal">
+            <img src="imagens/niver (5).jpg" alt="Aniversario Infantil" />
+          </div>
+          <div class="text reveal">
+            <p>
+              Assumimos cada projeto como uma história única. Combinamos
+              planejamento, moodboards, amostras e um acompanhamento próximo
+              para entregar um resultado que traduz a sua identidade.
+            </p>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap">
+              <span class="pill">Consultoria completa</span>
+              <span class="pill">Curadoria de peças</span>
+              <span class="pill">Decor de eventos</span>
+              <span class="pill">3D & Moodboard</span>
+            </div>
+            <a class="btn btn-primary" href="#servicos">Conheça os serviços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">O que fazemos</span>
+            <h2>Soluções de decoração do conceito à execução</h2>
+          </div>
+        </div>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="icon">🏡</div>
+            <h3>Casamentos</h3>
+            <p class="lead">
+              Layout, paleta e iluminação para residências e espaços comerciais.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🎉</div>
+            <h3>Decoração de Eventos Corporativos</h3>
+            <p class="lead">
+              Ambientação completa para casamentos, aniversários e corporativos.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🧭</div>
+            <h3>Aniverssários</h3>
+            <p class="lead">Sessões rápidas com guia de compras e moodboard.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Portfólio</span>
+            <h2>Projetos que contam histórias</h2>
+          </div>
+          <p class="lead">Seleção de ambientes e montagens recentes.</p>
+        </div>
+        <div class="masonry">
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/800x1100/?interior,scandinavian"
+              alt="Projeto estilo escandinavo"
+            />
+            <figcaption class="cap">Sala Escandinava</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/900x700/?interior,modern"
+              alt="Ambiente moderno"
+            />
+            <figcaption class="cap">Loft Moderno</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/900x1200/?bedroom,decor"
+              alt="Quarto decorado"
+            />
+            <figcaption class="cap">Suíte Aconchego</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/900x900/?kitchen,interior"
+              alt="Cozinha planejada"
+            />
+            <figcaption class="cap">Cozinha Planejada</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/900x1000/?wedding,decor"
+              alt="Evento decorado"
+            />
+            <figcaption class="cap">Casamento Rústico</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <img
+              src="https://source.unsplash.com/900x1000/?event,decor"
+              alt="Evento corporativo"
+            />
+            <figcaption class="cap">Evento Corporativo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Depoimentos</span>
+            <h2>O que dizem nossos clientes</h2>
+          </div>
+        </div>
+        <div class="carousel reveal" id="carousel">
+          <div class="track" id="track">
+            <div class="slide">
+              <p class="quote">
+                “Resultado impecável! O projeto valorizou cada detalhe do nosso
+                apartamento. Atendimento humanizado do início ao fim.”
+              </p>
+              <div class="author">— Ana & Lucas • Residencial</div>
+            </div>
+            <div class="slide">
+              <p class="quote">
+                “A ambientação do nosso evento corporativo ficou incrível e
+                super instagramável. Voltaremos a contratar!”
+              </p>
+              <div class="author">— Marina • Marketing</div>
+            </div>
+            <div class="slide">
+              <p class="quote">
+                “A consultoria express transformou minha sala com poucas trocas.
+                Investimento justo e resultado rápido.”
+              </p>
+              <div class="author">— Felipe • Consultoria</div>
+            </div>
+          </div>
+          <div
+            class="dots"
+            id="dots"
+            aria-label="Navegação dos depoimentos"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Contato</span>
+            <h2>Vamos criar algo único?</h2>
+          </div>
+        </div>
+        <div class="contact">
+          <form
+            onsubmit="event.preventDefault(); alert('Obrigado! Entraremos em contato em breve.'); this.reset();"
+          >
+            <input type="text" name="nome" placeholder="Seu nome" required />
+            <input
+              type="email"
+              name="email"
+              placeholder="Seu e-mail"
+              required
+            />
+            <input type="tel" name="telefone" placeholder="WhatsApp/Telefone" />
+            <textarea
+              name="mensagem"
+              placeholder="Conte um pouco sobre o projeto"
+              required
+            ></textarea>
+            <button class="btn btn-primary send" type="submit">
+              Enviar mensagem
+            </button>
+          </form>
+          <div class="card">
+            <h3>Atendimento</h3>
+            <p class="lead">Seg a Sex • 9h às 18h</p>
+            <div style="height: 14px"></div>
+            <p>Email: contato@ateliedecor.com.br</p>
+            <p>WhatsApp: (85) 9 9999-0000</p>
+            <div style="height: 14px"></div>
+            <a
+              class="btn btn-ghost"
+              href="https://wa.me/5585999990000"
+              target="_blank"
+              rel="noopener"
+              >Falar no WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="foot">
+        <div class="brand">
+          <div class="logo">
+            <img src="imagens/LogoDecoArte.png" alt="" />
+          </div>
+          <span>Ateliê Decor</span>
+        </div>
+        <div class="social">
+          <a href="#" aria-label="Instagram" title="Instagram">📷</a>
+          <a href="#" aria-label="Pinterest" title="Pinterest">📌</a>
+          <a href="#" aria-label="Facebook" title="Facebook">📘</a>
+        </div>
+      </div>
+      <div style="text-align: center; color: var(--muted); margin-top: 10px">
+        © <span id="year"></span> Ateliê Decor — Todos os direitos reservados
+      </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a
+      class="whats"
+      href="https://wa.me/5585999990000"
+      target="_blank"
+      aria-label="Chamar no WhatsApp"
+      >✆</a
+    >
+    <script src="script.js"></script>
+  </body>
+</html>
